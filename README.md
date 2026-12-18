@@ -7,17 +7,17 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/solmin6320/solmin6320/main/profile/stats-dark.svg" />
-  <img height="170" src="https://raw.githubusercontent.com/solmin6320/solmin6320/main/profile/stats.svg" alt="솔민의 GitHub 통계" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/solmin6320/solmin6320/cards/profile/stats-dark.svg" />
+  <img height="170" src="https://raw.githubusercontent.com/solmin6320/solmin6320/cards/profile/stats.svg" alt="솔민의 GitHub 통계" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/solmin6320/solmin6320/main/profile/top-langs-dark.svg" />
-  <img height="170" src="https://raw.githubusercontent.com/solmin6320/solmin6320/main/profile/top-langs.svg" alt="가장 많이 사용한 언어" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/solmin6320/solmin6320/cards/profile/top-langs-dark.svg" />
+  <img height="170" src="https://raw.githubusercontent.com/solmin6320/solmin6320/cards/profile/top-langs.svg" alt="가장 많이 사용한 언어" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/solmin6320/solmin6320/main/profile/streak-dark.svg" />
-  <img src="https://raw.githubusercontent.com/solmin6320/solmin6320/main/profile/streak.svg" alt="GitHub 연속 기여 기록" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/solmin6320/solmin6320/cards/profile/streak-dark.svg" />
+  <img src="https://raw.githubusercontent.com/solmin6320/solmin6320/cards/profile/streak.svg" alt="GitHub 연속 기여 기록" />
 </picture>
 
 </div>
