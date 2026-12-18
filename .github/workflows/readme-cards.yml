@@ -2,7 +2,7 @@ name: Update README cards
 
 on:
   schedule:
-    - cron: "0 */6 * * *" # 6시간마다 (UTC 기준 0·6·12·18시)
+    - cron: "17 * * * *" # 매시 17분 (실행이 몰리는 정각을 피함)
   push:
     branches: [main]
     paths:
@@ -80,12 +80,33 @@ jobs:
           path: profile/streak-dark.svg
           token: ${{ env.CARD_TOKEN }}
 
-      - name: Commit cards
+      # 카드는 main이 아닌 cards 브랜치에 커밋 1개로만 둡니다.
+      # 매번 새 커밋으로 덮어쓰기(force push)하므로 main 기록이 깨끗하고, 기록이 쌓이지도 않습니다.
+      - name: Publish cards to the cards branch
         run: |
+          OUT="$RUNNER_TEMP/cards"
+          mkdir -p "$OUT/profile"
+          mv profile/*.svg "$OUT/profile/"
+
+          # 지금 cards 브랜치의 카드와 같으면 아무것도 하지 않습니다.
+          if git fetch --depth=1 origin cards 2>/dev/null; then
+            mkdir -p "$RUNNER_TEMP/current"
+            git --work-tree="$RUNNER_TEMP/current" checkout FETCH_HEAD -- profile 2>/dev/null || true
+            if diff -rq "$OUT/profile" "$RUNNER_TEMP/current/profile" >/dev/null 2>&1; then
+              echo "카드 변경 없음"
+              exit 0
+            fi
+          fi
+
+          printf '%s\n' "# cards" "" "README 통계 카드를 담는 자동 생성 브랜치입니다. 직접 고치지 마세요." \
+            "만드는 곳: main 브랜치의 .github/workflows/readme-cards.yml" > "$OUT/README.md"
+
+          cd "$OUT"
+          git init -q -b cards
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
-          git diff --cached --quiet && { echo "변경 없음"; exit 0; }
-          git commit -m "chore: README 통계 카드 갱신"
-          git pull --rebase
-          git push
+          git add -A
+          git commit -q -m "chore: README 통계 카드 갱신"
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" cards:cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
