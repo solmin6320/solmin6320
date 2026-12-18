@@ -34,7 +34,7 @@
   </tr>
   <tr>
     <td align="center">Software Developer</td>
-    <td align="center">ECO</td>
+    <td align="center"><a href="http://www.eco.co.kr/" target="_blank" rel="noopener noreferrer">ECO</a></td>
     <td align="center">2027.03 ~ 현재</td>
   </tr>
 </table>
