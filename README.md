@@ -1,63 +1,107 @@
+<a href="https://solmin6320.github.io/Portfolio/" target="_blank" rel="noopener noreferrer"><img src="https://solmin6320.github.io/Portfolio/assets/og.png" width="100%" alt="김솔민 포트폴리오 바로가기" /></a>
+
+<br>
+
+## 📊 GitHub Stats
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Hi%20There!%20I'm%20Solmin&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Backend%20Developer%20%7C%20Always%20Learning&descAlignY=55&animation=fadeIn" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=solmin6320&show_icons=true&hide_border=true&count_private=true&theme=github_dark" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=solmin6320&show_icons=true&hide_border=true&count_private=true" alt="솔민의 GitHub 통계" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=solmin6320&layout=compact&langs_count=8&hide_border=true&theme=github_dark" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=solmin6320&layout=compact&langs_count=8&hide_border=true" alt="가장 많이 사용한 언어" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=solmin6320&hide_border=true&theme=github-dark-blue" />
+  <img src="https://streak-stats.demolab.com/?user=solmin6320&hide_border=true" alt="GitHub 연속 기여 기록" />
+</picture>
 
 </div>
 
 <br>
 
-## 🙋‍♂️ About Me
-
-```text
-안녕하세요! 최선의 트레이드오프와 협업 커뮤니케이션을 중시하는 개발자 김솔민입니다.
-
-
-🌱  현재 관심사  :  대용량 트래픽 처리 | 캐싱 전략과 안정적인 서버 운영 방법
-🎯  올해 목표    :  함께 개발하고 싶은 개발자로 기억되기
-```
-
-<br>
-
-## 📌 Portfolio & Links
-
-<div align="center">
+## 💻 Major Work Experience
 
 <table>
   <tr>
-    <td align="center" valign="top" width="280">
-      <br>
-      <b>📒 포트폴리오</b>
-      <br><br>
-      <a href="https://solmin6320-09.notion.site/3d7cf3b29e8880eda5bdf96dedbadc91?source=copy_link" target="_blank" rel="noopener noreferrer">
-        <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=notion&logoColor=white&logoSize=auto" alt="포트폴리오 보러가기" height="44" />
-      </a>
-      <br><br>
-      프로젝트 상세 · 트러블슈팅 · 이력
-      <br><br>
-    </td>
-    <td align="center" valign="top" width="280">
-      <br>
-      <b>🔍 분실물 찾기 서비스</b>
-      <br><br>
-       <a href="https://d3gltjya6f51ok.cloudfront.net/" target="_blank" rel="noopener noreferrer">
-        <img src="badge-lost-and-found.svg" alt="분실물 찾기 웹 사이트 바로가기" height="44" />
-      </a>
-      <br><br>
-      직접 설계 · 배포 · 운영 중
-      <br><br>
-    </td>
-    <td align="center" valign="top" width="280">
-      <br>
-      <b>✍️ 메모 블로그</b>
-      <br><br>
-      <a href="https://solmin6320.github.io/study-Blog/" target="_blank" rel="noopener noreferrer">
-        <img src="https://img.shields.io/badge/Study%20Blog-0F766E?style=for-the-badge" alt="학습 블로그 바로가기" height="44" />
-      </a>
-      <br><br>
-      학습한 내용들을 직접 기록
-      <br><br>
-    </td>
+    <th align="center" width="220">Role</th>
+    <th align="center" width="160">Company</th>
+    <th align="center" width="180">Period</th>
+  </tr>
+  <tr>
+    <td align="center">Software Developer</td>
+    <td align="center">ECO</td>
+    <td align="center">2027.03 ~ 현재</td>
   </tr>
 </table>
 
-</div>
+<br>
+
+## 🚀 Projects
+
+<table>
+  <tr>
+    <th width="190">프로젝트</th>
+    <th>소개</th>
+    <th width="150">링크</th>
+  </tr>
+  <tr>
+    <td align="center"><b>🔍 분실물 찾기</b><br><sub>개인 · 백엔드</sub></td>
+    <td>
+      분실 글과 습득 글, 경찰청 습득물까지 자동으로 매칭하는 서비스<br>
+      <img src="https://img.shields.io/badge/Java%2021-007396?style=flat-square&logo=openjdk&logoColor=white" />
+      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+      <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
+    </td>
+    <td align="center">
+      <a href="https://d3gltjya6f51ok.cloudfront.net/" target="_blank" rel="noopener noreferrer">🌐 서비스</a><br>
+      <a href="https://github.com/solmin6320/Lost-and-Found" target="_blank" rel="noopener noreferrer">💻 GitHub</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>🌱 잔디로그 (GLog)</b><br><sub>팀 · 백엔드</sub></td>
+    <td>
+      GitHub 잔디와 기록글로 매주 개발 습관을 인증하는 팀 협업 서비스<br>
+      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+      <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+    </td>
+    <td align="center">
+      <a href="https://glog-front.vercel.app/" target="_blank" rel="noopener noreferrer">🌐 서비스</a><br>
+      <a href="https://github.com/solmin6320/GLog-Backend" target="_blank" rel="noopener noreferrer">💻 GitHub</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>⭐ STARFLOW</b><br><sub>팀 · 풀스택</sub></td>
+    <td>
+      AI 선생님이 전화로 챙겨 주는 학생 자기관리 서비스 (Tmax IT 희망학교)<br>
+      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+      <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white" />
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+    </td>
+    <td align="center">
+      <a href="https://project-fe-eosin.vercel.app/" target="_blank" rel="noopener noreferrer">🌐 서비스</a><br>
+      <a href="https://github.com/Tmax-IT-Hope-School" target="_blank" rel="noopener noreferrer">💻 GitHub</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>☕ 카페 '오후 세 시'</b><br><sub>팀장 · 진행 중</sub></td>
+    <td>
+      학교 캡스톤 디자인 과제로 만든 팀 프로젝트<br>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" />
+    </td>
+    <td align="center">
+      <a href="https://github.com/solmin6320/cafe-3pm" target="_blank" rel="noopener noreferrer">💻 GitHub</a>
+    </td>
+  </tr>
+</table>
