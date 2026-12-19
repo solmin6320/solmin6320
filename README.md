@@ -65,7 +65,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center"><b>🌱 잔디로그 (GLog)</b><br><sub>팀 · 백엔드</sub></td>
+    <td align="center"><b>🌱 잔디로그 (GLog)</b><br><sub>팀(팀장) · 백엔드</sub></td>
     <td>
       GitHub 잔디와 기록글로 매주 개발 습관을 인증하는 팀 협업 서비스<br>
       <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
@@ -80,7 +80,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center"><b>⭐ STARFLOW</b><br><sub>팀 · 풀스택</sub></td>
+    <td align="center"><b>⭐ STARFLOW</b><br><sub>팀(팀장) · 풀스택</sub></td>
     <td>
       AI 선생님이 전화로 챙겨 주는 학생 자기관리 서비스 (Tmax IT 희망학교)<br>
       <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
@@ -94,7 +94,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center"><b>☕ 카페 '오후 세 시'</b><br><sub>팀장 · 진행 중</sub></td>
+    <td align="center"><b>☕ 카페 '오후 세 시'</b><br><sub>팀(팀장) · 진행 중</sub></td>
     <td>
       학교 캡스톤 디자인 과제로 만든 팀 프로젝트<br>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
